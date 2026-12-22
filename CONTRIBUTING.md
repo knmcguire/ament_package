@@ -16,3 +16,5 @@ Contributors must sign-off each commit by adding a `Signed-off-by: ...`
 line to commit messages to certify that they have the right to submit
 the code they are contributing to the project according to the
 [Developer Certificate of Origin (DCO)](https://developercertificate.org/).
+
+<!-- Windows PR job tryout: extra commit on rolling so the PR cannot fast-forward. -->
